@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+    <meta charset="UTF-8">
+    <title>Rodrigo Junges</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">JungCODes | Rodrigo Junges</div>
+
+        <nav class="nav">
+            <a href="#sobre">Sobre</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="main">
+
+    <section id="sobre" class="section">
+
+        <h1>Bem-vindo</h1>
+
+        <p>
+            Este é um site com códigos JavaScript para que você possa usá-los em seus projetos. Logo abaixo tem um box, onde você pode copiar o código do relógio em tempo real.
+        </p>
+
+    </section>
+
+
+    <section id="projetos" class="section">
+
+        <h2>Relógio em tempo real</h2>
+
+        <div id="txt" class="clock"></div>
+
+    </section>
+
+                            <section class="section">
+                                <h2>Código – Relógio em JavaScript</h2>
+
+                                <div class="code-box">
+                            
+                                        <button class="copy-btn" data-copy="clock-code">Copiar</button>
+
+                                    <pre><code id="clock-code">
+                                    
+                                        function startTime() {
+                                        const today = new Date();
+                                        let h = today.getHours();
+                                        let m = today.getMinutes();
+                                        let s = today.getSeconds();
+
+                                        m = m < 10 ? "0" + m : m;
+                                        s = s < 10 ? "0" + s : s;
+
+                                        document.getElementById("txt").innerHTML =
+                                            h + ":" + m + ":" + s;
+
+                                        setTimeout(startTime, 500);
+                                        }
+
+                                        document.addEventListener("DOMContentLoaded", startTime);
+                                    </code></pre>
+                                </div>
+                        
+                            </section>
+
+
+                            <section id="contato" class="section">
+                            <h2>Contato</h2>
+                            <p>rodrigojunges@hotmail.com</p>
+                            </section>
+
+                </main>
+
+                <!-- RODAPÉ -->
+                <footer class="footer">
+                    <p>© 2025 • JungCODes | Rodrigo Junges • Todos os direitos reservados</p>
+                </footer>
+
+                <!-- SEU JAVASCRIPT -->
+                <script src="script.js"></script>
+    </body>
+
+</html>
